@@ -1,0 +1,290 @@
+{
+  "Change Version": {
+    "n_resources": 2,
+    "max_concurrent": 1,
+    "resources": [
+      "ID4851",
+      "ID4890"
+    ]
+  },
+  "Final Inspection": {
+    "n_resources": 1,
+    "max_concurrent": 1,
+    "resources": [
+      "ID4493"
+    ]
+  },
+  "Final Inspection Q.C.": {
+    "n_resources": 5,
+    "max_concurrent": 6,
+    "resources": [
+      "ID0937",
+      "ID4163",
+      "ID4287",
+      "ID4493",
+      "ID4618"
+    ]
+  },
+  "Fix": {
+    "n_resources": 4,
+    "max_concurrent": 1,
+    "resources": [
+      "ID0997",
+      "ID4219",
+      "ID4445",
+      "ID4528"
+    ]
+  },
+  "Flat Grinding": {
+    "n_resources": 7,
+    "max_concurrent": 4,
+    "resources": [
+      "ID0420",
+      "ID0998",
+      "ID3716",
+      "ID4528",
+      "ID4618",
+      "ID4872",
+      "ID4882"
+    ]
+  },
+  "Grinding Rework": {
+    "n_resources": 6,
+    "max_concurrent": 3,
+    "resources": [
+      "ID0998",
+      "ID4355",
+      "ID4385",
+      "ID4528",
+      "ID4872",
+      "ID4882"
+    ]
+  },
+  "Lapping": {
+    "n_resources": 11,
+    "max_concurrent": 5,
+    "resources": [
+      "ID0420",
+      "ID0937",
+      "ID0998",
+      "ID4163",
+      "ID4287",
+      "ID4355",
+      "ID4445",
+      "ID4528",
+      "ID4718",
+      "ID4872",
+      "ID4882"
+    ]
+  },
+  "Laser Marking": {
+    "n_resources": 15,
+    "max_concurrent": 3,
+    "resources": [
+      "ID0420",
+      "ID0937",
+      "ID0997",
+      "ID0998",
+      "ID3846",
+      "ID4355",
+      "ID4385",
+      "ID4445",
+      "ID4528",
+      "ID4618",
+      "ID4718",
+      "ID4794",
+      "ID4872",
+      "ID4882",
+      "ID4932"
+    ]
+  },
+  "Milling": {
+    "n_resources": 7,
+    "max_concurrent": 2,
+    "resources": [
+      "ID0937",
+      "ID0997",
+      "ID4140",
+      "ID4162",
+      "ID4287",
+      "ID4326",
+      "ID4873"
+    ]
+  },
+  "Milling Q.C.": {
+    "n_resources": 1,
+    "max_concurrent": 1,
+    "resources": [
+      "ID4287"
+    ]
+  },
+  "Nitration Q.C.": {
+    "n_resources": 3,
+    "max_concurrent": 1,
+    "resources": [
+      "ID4287",
+      "ID4493",
+      "ID4618"
+    ]
+  },
+  "Packing": {
+    "n_resources": 4,
+    "max_concurrent": 12,
+    "resources": [
+      "ID4291",
+      "ID4491",
+      "ID4493",
+      "ID4820"
+    ]
+  },
+  "Rework Milling": {
+    "n_resources": 1,
+    "max_concurrent": 1,
+    "resources": [
+      "ID3641"
+    ]
+  },
+  "Round  Q.C.": {
+    "n_resources": 1,
+    "max_concurrent": 1,
+    "resources": [
+      "ID4493"
+    ]
+  },
+  "Round Grinding": {
+    "n_resources": 15,
+    "max_concurrent": 5,
+    "resources": [
+      "ID0420",
+      "ID0937",
+      "ID0998",
+      "ID3854",
+      "ID4109",
+      "ID4160",
+      "ID4163",
+      "ID4287",
+      "ID4355",
+      "ID4385",
+      "ID4445",
+      "ID4493",
+      "ID4528",
+      "ID4618",
+      "ID4872"
+    ]
+  },
+  "SETUP     Turning & Milling": {
+    "n_resources": 1,
+    "max_concurrent": 1,
+    "resources": [
+      "ID4932"
+    ]
+  },
+  "Setup": {
+    "n_resources": 2,
+    "max_concurrent": 1,
+    "resources": [
+      "ID4219",
+      "ID4932"
+    ]
+  },
+  "Stress Relief": {
+    "n_resources": 2,
+    "max_concurrent": 1,
+    "resources": [
+      "ID3998",
+      "ID4932"
+    ]
+  },
+  "Turn & Mill. & Screw Assem": {
+    "n_resources": 6,
+    "max_concurrent": 2,
+    "resources": [
+      "ID0937",
+      "ID3846",
+      "ID4132",
+      "ID4287",
+      "ID4641",
+      "ID4932"
+    ]
+  },
+  "Turning": {
+    "n_resources": 13,
+    "max_concurrent": 2,
+    "resources": [
+      "ID0997",
+      "ID3718",
+      "ID3846",
+      "ID4132",
+      "ID4167",
+      "ID4219",
+      "ID4429",
+      "ID4442",
+      "ID4622",
+      "ID4641",
+      "ID4794",
+      "ID4799",
+      "ID4932"
+    ]
+  },
+  "Turning & Milling": {
+    "n_resources": 22,
+    "max_concurrent": 8,
+    "resources": [
+      "ID0937",
+      "ID0997",
+      "ID3846",
+      "ID4132",
+      "ID4140",
+      "ID4142",
+      "ID4162",
+      "ID4163",
+      "ID4167",
+      "ID4219",
+      "ID4287",
+      "ID4355",
+      "ID4429",
+      "ID4445",
+      "ID4529",
+      "ID4618",
+      "ID4641",
+      "ID4718",
+      "ID4783",
+      "ID4794",
+      "ID4872",
+      "ID4932"
+    ]
+  },
+  "Turning & Milling Q.C.": {
+    "n_resources": 9,
+    "max_concurrent": 5,
+    "resources": [
+      "ID0420",
+      "ID0937",
+      "ID4163",
+      "ID4167",
+      "ID4287",
+      "ID4493",
+      "ID4529",
+      "ID4618",
+      "ID4955"
+    ]
+  },
+  "Turning Q.C.": {
+    "n_resources": 5,
+    "max_concurrent": 2,
+    "resources": [
+      "ID0937",
+      "ID4163",
+      "ID4287",
+      "ID4493",
+      "ID4618"
+    ]
+  },
+  "Turning Rework": {
+    "n_resources": 1,
+    "max_concurrent": 1,
+    "resources": [
+      "ID4442"
+    ]
+  }
+}

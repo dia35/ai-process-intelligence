@@ -1,0 +1,25 @@
+activity,n_obs,category,n_resources,method,mean_min
+Turning & Milling,1269,high_volume,22,empirical,305.04176516942476
+Round Grinding,774,high_volume,15,empirical,216.16020671834625
+Final Inspection Q.C.,550,high_volume,5,empirical,115.01457194899818
+Turning & Milling Q.C.,522,high_volume,9,empirical,91.61877394636015
+Lapping,370,high_volume,11,empirical,108.0
+Packing,277,high_volume,4,deterministic,60.0
+Laser Marking,252,high_volume,15,empirical,57.76190476190476
+Turning,127,high_volume,13,gamma,249.83464566929135
+Flat Grinding,114,high_volume,7,empirical,96.74107142857143
+Grinding Rework,97,high_volume,6,gamma,158.17525773195877
+Turning Q.C.,55,low_volume,5,probabilistic_branching,88.07272727272728
+Turn & Mill. & Screw Assem,35,low_volume,6,probabilistic_branching,319.51428571428573
+Milling,30,low_volume,7,probabilistic_branching,328.6333333333333
+Fix,6,low_volume,4,probabilistic_branching,135.66666666666666
+Change Version,4,low_volume,2,probabilistic_branching,491.75
+Nitration Q.C.,4,low_volume,3,probabilistic_branching,26.25
+SETUP     Turning & Milling,3,low_volume,1,probabilistic_branching,200.66666666666666
+Stress Relief,3,low_volume,2,probabilistic_branching,120.0
+Turning Rework,3,low_volume,1,probabilistic_branching,150.0
+Setup,2,low_volume,2,probabilistic_branching,94.5
+Rework Milling,2,low_volume,1,probabilistic_branching,105.0
+Round  Q.C.,2,low_volume,1,probabilistic_branching,67.5
+Final Inspection,1,low_volume,1,probabilistic_branching,75.0
+Milling Q.C.,1,low_volume,1,probabilistic_branching,75.0

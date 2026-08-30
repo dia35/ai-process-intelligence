@@ -1,0 +1,15 @@
+metric,value
+file_name,BPI Challenge 2017.xes
+file_size_mb,552.12
+total_events,1202267
+total_columns,19
+duplicate_rows,0
+detected_case_col,case:concept:name
+detected_activity_col,concept:name
+detected_timestamp_col,time:timestamp
+detected_resource_col,org:resource
+unique_cases,31509
+avg_events_per_case,38.2
+unique_activities,26
+date_range_min,2016-01-01 09:51:15.304000+00:00
+date_range_max,2017-02-01 14:11:03.499000+00:00

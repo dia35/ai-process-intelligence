@@ -1,0 +1,920 @@
+{
+  "baseline": {
+    "n_arrived": 225,
+    "n_completed": 225,
+    "mean_lead_time_min": 3482.854653205355,
+    "std_lead_time_min": 3325.941844878536,
+    "throughput_per_day": 2.2389761521398115,
+    "station_kpis": {
+      "Lapping": {
+        "mean_processing_min": 108.57758620689656,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.05222204562259431,
+        "n_events": 348
+      },
+      "Flat Grinding": {
+        "mean_processing_min": 88.1984126984127,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.01919887498358775,
+        "n_events": 126
+      },
+      "Packing": {
+        "mean_processing_min": 60.0,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.008568921076090637,
+        "n_events": 248
+      },
+      "Final Inspection Q.C.": {
+        "mean_processing_min": 115.60887096774194,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.06604288606790179,
+        "n_events": 496
+      },
+      "Turning & Milling": {
+        "mean_processing_min": 321.29494614747307,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.33498521170072354,
+        "n_events": 1207
+      },
+      "Round Grinding": {
+        "mean_processing_min": 226.04608294930875,
+        "mean_queue_wait_min": 0.20583717357910905,
+        "utilization": 0.20338195965696673,
+        "n_events": 651
+      },
+      "Grinding Rework": {
+        "mean_processing_min": 150.19294287547038,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.026985305093409736,
+        "n_events": 78
+      },
+      "Turning": {
+        "mean_processing_min": 241.9368893305433,
+        "mean_queue_wait_min": 6.305090084802476,
+        "utilization": 0.10449284828973288,
+        "n_events": 125
+      },
+      "Turning Q.C.": {
+        "mean_processing_min": 114.04,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.01970160805478581,
+        "n_events": 50
+      },
+      "Turning & Milling Q.C.": {
+        "mean_processing_min": 90.51918735891648,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.05542157018568299,
+        "n_events": 443
+      },
+      "Change Version": {
+        "mean_processing_min": 489.4,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.033819596569667404,
+        "n_events": 10
+      },
+      "Laser Marking": {
+        "mean_processing_min": 53.97942386831276,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.0302146606868497,
+        "n_events": 243
+      },
+      "Stress Relief": {
+        "mean_processing_min": 160.0,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.003317001706873795,
+        "n_events": 3
+      },
+      "Milling": {
+        "mean_processing_min": 268.0769230769231,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.024082814475948282,
+        "n_events": 26
+      },
+      "SETUP     Turning & Milling": {
+        "mean_processing_min": 180.85714285714286,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.008748592001879635,
+        "n_events": 7
+      },
+      "Turning Rework": {
+        "mean_processing_min": 150.0,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.003109689100194183,
+        "n_events": 3
+      },
+      "Nitration Q.C.": {
+        "mean_processing_min": 26.25,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.0007255941233786427,
+        "n_events": 4
+      },
+      "Round  Q.C.": {
+        "mean_processing_min": 60.0,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.0008292504267184488,
+        "n_events": 2
+      },
+      "Turn & Mill. & Screw Assem": {
+        "mean_processing_min": 377.65384615384613,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.03392670808311853,
+        "n_events": 26
+      },
+      "Final Inspection": {
+        "mean_processing_min": 75.0,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.0015548445500970915,
+        "n_events": 3
+      },
+      "Setup": {
+        "mean_processing_min": 76.0,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.0010503838738433683,
+        "n_events": 2
+      },
+      "Fix": {
+        "mean_processing_min": 242.25,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.006696197195751473,
+        "n_events": 4
+      },
+      "Rework Milling": {
+        "mean_processing_min": 120.0,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.0016585008534368976,
+        "n_events": 2
+      },
+      "Milling Q.C.": {
+        "mean_processing_min": 75.0,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.0005182815166990305,
+        "n_events": 1
+      }
+    }
+  },
+  "demand_+20pct": {
+    "n_arrived": 225,
+    "n_completed": 225,
+    "mean_lead_time_min": 3491.7433685137216,
+    "std_lead_time_min": 3329.811061293111,
+    "throughput_per_day": 2.5903318263038604,
+    "station_kpis": {
+      "Lapping": {
+        "mean_processing_min": 108.57758620689656,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.060417091393142816,
+        "n_events": 348
+      },
+      "Flat Grinding": {
+        "mean_processing_min": 88.1984126984127,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.022211695667989816,
+        "n_events": 126
+      },
+      "Packing": {
+        "mean_processing_min": 60.0,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.009913615631533293,
+        "n_events": 248
+      },
+      "Final Inspection Q.C.": {
+        "mean_processing_min": 115.60887096774194,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.07640679402464813,
+        "n_events": 496
+      },
+      "Turning & Milling": {
+        "mean_processing_min": 321.29494614747307,
+        "mean_queue_wait_min": 1.1277233396250321,
+        "utilization": 0.3875534156003534,
+        "n_events": 1207
+      },
+      "Round Grinding": {
+        "mean_processing_min": 226.04608294930875,
+        "mean_queue_wait_min": 0.7045041578928966,
+        "utilization": 0.23529806804417955,
+        "n_events": 651
+      },
+      "Turning": {
+        "mean_processing_min": 241.93688933054366,
+        "mean_queue_wait_min": 8.49575675146922,
+        "utilization": 0.1208905911245876,
+        "n_events": 125
+      },
+      "Turning Q.C.": {
+        "mean_processing_min": 114.04,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.02279332110121082,
+        "n_events": 50
+      },
+      "Grinding Rework": {
+        "mean_processing_min": 150.19294287547038,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.03122002642108266,
+        "n_events": 78
+      },
+      "Turning & Milling Q.C.": {
+        "mean_processing_min": 90.51918735891648,
+        "mean_queue_wait_min": 0.09104589917230727,
+        "utilization": 0.0641187075523363,
+        "n_events": 443
+      },
+      "Change Version": {
+        "mean_processing_min": 489.4,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.0391268023392935,
+        "n_events": 10
+      },
+      "Laser Marking": {
+        "mean_processing_min": 53.97942386831276,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.034956154902909195,
+        "n_events": 243
+      },
+      "Stress Relief": {
+        "mean_processing_min": 160.0,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.0038375286315612744,
+        "n_events": 3
+      },
+      "Milling": {
+        "mean_processing_min": 268.0769230769231,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.027862056835398004,
+        "n_events": 26
+      },
+      "SETUP     Turning & Milling": {
+        "mean_processing_min": 180.85714285714286,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.010121481765742861,
+        "n_events": 7
+      },
+      "Turning Rework": {
+        "mean_processing_min": 150.0,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.0035976830920886947,
+        "n_events": 3
+      },
+      "Nitration Q.C.": {
+        "mean_processing_min": 26.25,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.0008394593881540289,
+        "n_events": 4
+      },
+      "Round  Q.C.": {
+        "mean_processing_min": 60.0,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.0009593821578903186,
+        "n_events": 2
+      },
+      "Turn & Mill. & Screw Assem": {
+        "mean_processing_min": 377.653846153846,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.03925072253468764,
+        "n_events": 26
+      },
+      "Final Inspection": {
+        "mean_processing_min": 75.0,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.0017988415460443474,
+        "n_events": 3
+      },
+      "Setup": {
+        "mean_processing_min": 76.0,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.0012152173999944037,
+        "n_events": 2
+      },
+      "Fix": {
+        "mean_processing_min": 242.25,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.007747010924964323,
+        "n_events": 4
+      },
+      "Rework Milling": {
+        "mean_processing_min": 120.0,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.0019187643157806372,
+        "n_events": 2
+      },
+      "Milling Q.C.": {
+        "mean_processing_min": 75.0,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.0005996138486814492,
+        "n_events": 1
+      }
+    }
+  },
+  "demand_+40pct": {
+    "n_arrived": 225,
+    "n_completed": 225,
+    "mean_lead_time_min": 3509.8653809307784,
+    "std_lead_time_min": 3333.877266640261,
+    "throughput_per_day": 2.920117783234043,
+    "station_kpis": {
+      "Lapping": {
+        "mean_processing_min": 108.57758620689656,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.06810904348117179,
+        "n_events": 348
+      },
+      "Flat Grinding": {
+        "mean_processing_min": 88.1984126984127,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.02503955935577154,
+        "n_events": 126
+      },
+      "Packing": {
+        "mean_processing_min": 60.0,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.011175759417315472,
+        "n_events": 248
+      },
+      "Final Inspection Q.C.": {
+        "mean_processing_min": 115.60887096774194,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.08613446189619674,
+        "n_events": 496
+      },
+      "Turning & Milling": {
+        "mean_processing_min": 321.29494614747307,
+        "mean_queue_wait_min": 4.065559756447367,
+        "utilization": 0.43689445860012016,
+        "n_events": 1207
+      },
+      "Round Grinding": {
+        "mean_processing_min": 226.04608294930875,
+        "mean_queue_wait_min": 1.2824186494005465,
+        "utilization": 0.26525484722814124,
+        "n_events": 651
+      },
+      "Turning": {
+        "mean_processing_min": 241.93688933054366,
+        "mean_queue_wait_min": 10.060518656231173,
+        "utilization": 0.1362816768816449,
+        "n_events": 125
+      },
+      "Turning Q.C.": {
+        "mean_processing_min": 114.04,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.02569523395061807,
+        "n_events": 50
+      },
+      "Grinding Rework": {
+        "mean_processing_min": 150.19294287546987,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.03519477829808571,
+        "n_events": 78
+      },
+      "Turning & Milling Q.C.": {
+        "mean_processing_min": 90.51918735891648,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.07228192784425007,
+        "n_events": 443
+      },
+      "Change Version": {
+        "mean_processing_min": 489.4,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.04410819886156606,
+        "n_events": 10
+      },
+      "Laser Marking": {
+        "mean_processing_min": 53.97942386831276,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.03940656889164705,
+        "n_events": 243
+      },
+      "Stress Relief": {
+        "mean_processing_min": 160.0,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.004326100419605989,
+        "n_events": 3
+      },
+      "Milling": {
+        "mean_processing_min": 268.0769230769231,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.03140929158818098,
+        "n_events": 26
+      },
+      "SETUP     Turning & Milling": {
+        "mean_processing_min": 180.85714285714286,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.011410089856710796,
+        "n_events": 7
+      },
+      "Turning Rework": {
+        "mean_processing_min": 150.0,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.004055719143380615,
+        "n_events": 3
+      },
+      "Nitration Q.C.": {
+        "mean_processing_min": 26.25,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.0009463344667888101,
+        "n_events": 4
+      },
+      "Round  Q.C.": {
+        "mean_processing_min": 60.0,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.0010815251049014973,
+        "n_events": 2
+      },
+      "Turn & Mill. & Screw Assem": {
+        "mean_processing_min": 377.65384615384613,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.04424789585428251,
+        "n_events": 26
+      },
+      "Final Inspection": {
+        "mean_processing_min": 75.0,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.0020278595716903074,
+        "n_events": 3
+      },
+      "Setup": {
+        "mean_processing_min": 76.0,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.0013699317995418967,
+        "n_events": 2
+      },
+      "Fix": {
+        "mean_processing_min": 242.25,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.008733315222079591,
+        "n_events": 4
+      },
+      "Rework Milling": {
+        "mean_processing_min": 120.0,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.0021630502098029946,
+        "n_events": 2
+      },
+      "Milling Q.C.": {
+        "mean_processing_min": 75.0,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.0006759531905634358,
+        "n_events": 1
+      }
+    }
+  },
+  "capacity_+1": {
+    "n_arrived": 225,
+    "n_completed": 225,
+    "mean_lead_time_min": 3482.854653205355,
+    "std_lead_time_min": 3325.941844878536,
+    "throughput_per_day": 2.2389761521398115,
+    "station_kpis": {
+      "Lapping": {
+        "mean_processing_min": 108.57758620689656,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.05222204562259431,
+        "n_events": 348
+      },
+      "Flat Grinding": {
+        "mean_processing_min": 88.1984126984127,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.01919887498358775,
+        "n_events": 126
+      },
+      "Packing": {
+        "mean_processing_min": 60.0,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.008568921076090637,
+        "n_events": 248
+      },
+      "Final Inspection Q.C.": {
+        "mean_processing_min": 115.60887096774194,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.06604288606790179,
+        "n_events": 496
+      },
+      "Turning & Milling": {
+        "mean_processing_min": 321.29494614747307,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.29776463262286534,
+        "n_events": 1207
+      },
+      "Round Grinding": {
+        "mean_processing_min": 226.04608294930875,
+        "mean_queue_wait_min": 0.20583717357910905,
+        "utilization": 0.20338195965696673,
+        "n_events": 651
+      },
+      "Grinding Rework": {
+        "mean_processing_min": 150.19294287547038,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.026985305093409736,
+        "n_events": 78
+      },
+      "Turning": {
+        "mean_processing_min": 241.9368893305433,
+        "mean_queue_wait_min": 6.305090084802476,
+        "utilization": 0.10449284828973288,
+        "n_events": 125
+      },
+      "Turning Q.C.": {
+        "mean_processing_min": 114.04,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.01970160805478581,
+        "n_events": 50
+      },
+      "Turning & Milling Q.C.": {
+        "mean_processing_min": 90.51918735891648,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.05542157018568299,
+        "n_events": 443
+      },
+      "Change Version": {
+        "mean_processing_min": 489.4,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.033819596569667404,
+        "n_events": 10
+      },
+      "Laser Marking": {
+        "mean_processing_min": 53.97942386831276,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.0302146606868497,
+        "n_events": 243
+      },
+      "Stress Relief": {
+        "mean_processing_min": 160.0,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.003317001706873795,
+        "n_events": 3
+      },
+      "Milling": {
+        "mean_processing_min": 268.0769230769231,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.024082814475948282,
+        "n_events": 26
+      },
+      "SETUP     Turning & Milling": {
+        "mean_processing_min": 180.85714285714286,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.008748592001879635,
+        "n_events": 7
+      },
+      "Turning Rework": {
+        "mean_processing_min": 150.0,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.003109689100194183,
+        "n_events": 3
+      },
+      "Nitration Q.C.": {
+        "mean_processing_min": 26.25,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.0007255941233786427,
+        "n_events": 4
+      },
+      "Round  Q.C.": {
+        "mean_processing_min": 60.0,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.0008292504267184488,
+        "n_events": 2
+      },
+      "Turn & Mill. & Screw Assem": {
+        "mean_processing_min": 377.65384615384613,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.03392670808311853,
+        "n_events": 26
+      },
+      "Final Inspection": {
+        "mean_processing_min": 75.0,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.0015548445500970915,
+        "n_events": 3
+      },
+      "Setup": {
+        "mean_processing_min": 76.0,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.0010503838738433683,
+        "n_events": 2
+      },
+      "Fix": {
+        "mean_processing_min": 242.25,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.006696197195751473,
+        "n_events": 4
+      },
+      "Rework Milling": {
+        "mean_processing_min": 120.0,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.0016585008534368976,
+        "n_events": 2
+      },
+      "Milling Q.C.": {
+        "mean_processing_min": 75.0,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.0005182815166990305,
+        "n_events": 1
+      }
+    }
+  },
+  "capacity_+2": {
+    "n_arrived": 225,
+    "n_completed": 225,
+    "mean_lead_time_min": 3482.854653205355,
+    "std_lead_time_min": 3325.941844878536,
+    "throughput_per_day": 2.2389761521398115,
+    "station_kpis": {
+      "Lapping": {
+        "mean_processing_min": 108.57758620689656,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.05222204562259431,
+        "n_events": 348
+      },
+      "Flat Grinding": {
+        "mean_processing_min": 88.1984126984127,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.01919887498358775,
+        "n_events": 126
+      },
+      "Packing": {
+        "mean_processing_min": 60.0,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.008568921076090637,
+        "n_events": 248
+      },
+      "Final Inspection Q.C.": {
+        "mean_processing_min": 115.60887096774194,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.06604288606790179,
+        "n_events": 496
+      },
+      "Turning & Milling": {
+        "mean_processing_min": 321.29494614747307,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.26798816936057884,
+        "n_events": 1207
+      },
+      "Round Grinding": {
+        "mean_processing_min": 226.04608294930875,
+        "mean_queue_wait_min": 0.20583717357910905,
+        "utilization": 0.20338195965696673,
+        "n_events": 651
+      },
+      "Grinding Rework": {
+        "mean_processing_min": 150.19294287547038,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.026985305093409736,
+        "n_events": 78
+      },
+      "Turning": {
+        "mean_processing_min": 241.9368893305433,
+        "mean_queue_wait_min": 6.305090084802476,
+        "utilization": 0.10449284828973288,
+        "n_events": 125
+      },
+      "Turning Q.C.": {
+        "mean_processing_min": 114.04,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.01970160805478581,
+        "n_events": 50
+      },
+      "Turning & Milling Q.C.": {
+        "mean_processing_min": 90.51918735891648,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.05542157018568299,
+        "n_events": 443
+      },
+      "Change Version": {
+        "mean_processing_min": 489.4,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.033819596569667404,
+        "n_events": 10
+      },
+      "Laser Marking": {
+        "mean_processing_min": 53.97942386831276,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.0302146606868497,
+        "n_events": 243
+      },
+      "Stress Relief": {
+        "mean_processing_min": 160.0,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.003317001706873795,
+        "n_events": 3
+      },
+      "Milling": {
+        "mean_processing_min": 268.0769230769231,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.024082814475948282,
+        "n_events": 26
+      },
+      "SETUP     Turning & Milling": {
+        "mean_processing_min": 180.85714285714286,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.008748592001879635,
+        "n_events": 7
+      },
+      "Turning Rework": {
+        "mean_processing_min": 150.0,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.003109689100194183,
+        "n_events": 3
+      },
+      "Nitration Q.C.": {
+        "mean_processing_min": 26.25,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.0007255941233786427,
+        "n_events": 4
+      },
+      "Round  Q.C.": {
+        "mean_processing_min": 60.0,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.0008292504267184488,
+        "n_events": 2
+      },
+      "Turn & Mill. & Screw Assem": {
+        "mean_processing_min": 377.65384615384613,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.03392670808311853,
+        "n_events": 26
+      },
+      "Final Inspection": {
+        "mean_processing_min": 75.0,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.0015548445500970915,
+        "n_events": 3
+      },
+      "Setup": {
+        "mean_processing_min": 76.0,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.0010503838738433683,
+        "n_events": 2
+      },
+      "Fix": {
+        "mean_processing_min": 242.25,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.006696197195751473,
+        "n_events": 4
+      },
+      "Rework Milling": {
+        "mean_processing_min": 120.0,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.0016585008534368976,
+        "n_events": 2
+      },
+      "Milling Q.C.": {
+        "mean_processing_min": 75.0,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.0005182815166990305,
+        "n_events": 1
+      }
+    }
+  },
+  "combined_+40pct_+2cap": {
+    "n_arrived": 225,
+    "n_completed": 225,
+    "mean_lead_time_min": 3491.1365464023825,
+    "std_lead_time_min": 3326.321512183036,
+    "throughput_per_day": 2.920117783234043,
+    "station_kpis": {
+      "Lapping": {
+        "mean_processing_min": 108.57758620689656,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.06810904348117179,
+        "n_events": 348
+      },
+      "Flat Grinding": {
+        "mean_processing_min": 88.1984126984127,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.02503955935577154,
+        "n_events": 126
+      },
+      "Packing": {
+        "mean_processing_min": 60.0,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.011175759417315472,
+        "n_events": 248
+      },
+      "Final Inspection Q.C.": {
+        "mean_processing_min": 115.60887096774194,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.08613446189619674,
+        "n_events": 496
+      },
+      "Turning & Milling": {
+        "mean_processing_min": 321.29494614747307,
+        "mean_queue_wait_min": 0.40288791572967475,
+        "utilization": 0.34951556688009616,
+        "n_events": 1207
+      },
+      "Round Grinding": {
+        "mean_processing_min": 226.04608294930875,
+        "mean_queue_wait_min": 1.6001715570152084,
+        "utilization": 0.26525484722814124,
+        "n_events": 651
+      },
+      "Turning": {
+        "mean_processing_min": 241.93688933054366,
+        "mean_queue_wait_min": 10.060518656231173,
+        "utilization": 0.1362816768816449,
+        "n_events": 125
+      },
+      "Turning Q.C.": {
+        "mean_processing_min": 114.04,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.02569523395061807,
+        "n_events": 50
+      },
+      "Grinding Rework": {
+        "mean_processing_min": 150.19294287546987,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.03519477829808571,
+        "n_events": 78
+      },
+      "Turning & Milling Q.C.": {
+        "mean_processing_min": 90.51918735891648,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.07228192784425007,
+        "n_events": 443
+      },
+      "Change Version": {
+        "mean_processing_min": 489.4,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.04410819886156606,
+        "n_events": 10
+      },
+      "Laser Marking": {
+        "mean_processing_min": 53.97942386831276,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.03940656889164705,
+        "n_events": 243
+      },
+      "Stress Relief": {
+        "mean_processing_min": 160.0,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.004326100419605989,
+        "n_events": 3
+      },
+      "Milling": {
+        "mean_processing_min": 268.0769230769231,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.03140929158818098,
+        "n_events": 26
+      },
+      "SETUP     Turning & Milling": {
+        "mean_processing_min": 180.85714285714286,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.011410089856710796,
+        "n_events": 7
+      },
+      "Turning Rework": {
+        "mean_processing_min": 150.0,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.004055719143380615,
+        "n_events": 3
+      },
+      "Nitration Q.C.": {
+        "mean_processing_min": 26.25,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.0009463344667888101,
+        "n_events": 4
+      },
+      "Round  Q.C.": {
+        "mean_processing_min": 60.0,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.0010815251049014973,
+        "n_events": 2
+      },
+      "Turn & Mill. & Screw Assem": {
+        "mean_processing_min": 377.65384615384613,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.04424789585428251,
+        "n_events": 26
+      },
+      "Final Inspection": {
+        "mean_processing_min": 75.0,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.0020278595716903074,
+        "n_events": 3
+      },
+      "Setup": {
+        "mean_processing_min": 76.0,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.0013699317995418967,
+        "n_events": 2
+      },
+      "Fix": {
+        "mean_processing_min": 242.25,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.008733315222079591,
+        "n_events": 4
+      },
+      "Rework Milling": {
+        "mean_processing_min": 120.0,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.0021630502098029946,
+        "n_events": 2
+      },
+      "Milling Q.C.": {
+        "mean_processing_min": 75.0,
+        "mean_queue_wait_min": 0.0,
+        "utilization": 0.0006759531905634358,
+        "n_events": 1
+      }
+    }
+  }
+}

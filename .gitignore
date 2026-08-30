@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+.env
+data/raw/*.xes
+data/raw/production/*.xes
