@@ -98,13 +98,6 @@ gerekmez, tüm veri dosyaya gömülü).
   üzerinden (abonelik kapsamında, ücretsiz) eşdeğer şekilde üretildi — script
   kodu gerçek kullanım için doğru, ama depodaki örnek çıktı bu şekilde
   üretilmedi.
-- **HTML replay'in etkileşimli akışı** (play/pause/hız/scrubber) headless
-  ortamda test edilemedi; statik render doğrulandı ama etkileşimli kullanım
-  kullanıcı tarafından manuel test edilmedi.
 
-## Eski Faz (arşiv)
 
-Bu projenin ilk kapsamı BPI Challenge 2017 (kredi başvuru süreci) event
-log'uyla başladı (`scripts/`, `docs/`, `data/raw/BPI Challenge 2017.xes`).
-Bu, mevcut Production.xes çalışmasının yerini almadı — ayrı, tamamlanmamış
-bir ilk deneme olarak saklı kalıyor.
+
